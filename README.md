@@ -84,7 +84,6 @@ flowchart LR
 
 ## 📸 Visual Showcase
 
-> *Replace the placeholder paths in `docs/images/` with your exported renders and bench photos.*
 
 | Custom TX PCB (Top) | Custom TX 3D Render |
 | :---: | :---: |
