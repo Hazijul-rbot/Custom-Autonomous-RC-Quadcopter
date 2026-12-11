@@ -202,5 +202,5 @@ This repository is published for portfolio inspection and technical documentatio
 ## 👤 Author
 
 **Hazijul Haque**  
-B.Tech Electronics & Communication Engineering (AI & Cybernetics) — VIT Bhopal  
-Head of Electronics, Vidrut Drones | Avionics Team, Team Agnipaksha
+GitHub: [@Hazijul-rbot](https://github.com/Hazijul-rbot) 
+B.Tech Electronics & Communication Engineering (AI & Cybernetics) — VIT Bhopal
