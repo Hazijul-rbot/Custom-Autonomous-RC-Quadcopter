@@ -27,18 +27,19 @@
 
 | PCB Layout (Top) | Schematic Overview |
 | :---: | :---: |
-| ![PCB Top](images/pcb_top.png) | ![Schematic](images/schematic.png) |
+| <img src="images/pcb_top.png" width="400" alt="PCB Top"> | <img src="images/schematic.png" width="400" alt="Schematic"> |
 | *2-layer 150 × 112 mm gamepad layout* | *Power, MCU, RF, and I/O schematic* |
 
 | 3D Render (Front) | 3D Render (Back) |
 | :---: | :---: |
-| ![3D Front](images/3d_front.png) | ![3D Back](images/3d_back.png) |
+| <img src="images/3d_front.png" width="400" alt="3D Front"> | <img src="images/3d_back.png" width="400" alt="3D Back"> |
 | *Ergonomic controller form factor* | *Ground plane & routing view* |
 
 | Assembled Prototype | Bench & Flight Testing |
 | :---: | :---: |
-| ![Assembled](images/assembled.jpg) | ![In Use](images/in_use.jpg) |
+| <img src="images/assembled.jpg" width="400" alt="Assembled"> | <img src="images/in_use.jpg" width="400" alt="In Use"> |
 | *Hardware prototype* | *Mission Planner calibration & live link* |
+
 
 ---
 
