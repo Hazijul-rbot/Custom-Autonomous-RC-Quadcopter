@@ -81,23 +81,52 @@ flowchart LR
 
 ## 📸 Visual Showcase
 
+<table>
+  <tr>
+    <th width="50%">Custom TX PCB (Top)</th>
+    <th width="50%">Custom TX 3D Render</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/images/tx_pcb_top.png" height="260" alt="TX PCB Top"><br>
+      <em>2-layer 150 × 112 mm KiCad gamepad layout</em>
+    </td>
+    <td align="center">
+      <img src="docs/images/tx_3d_front.png" height="260" alt="TX 3D"><br>
+      <em>Ergonomic controller form factor</em>
+    </td>
+  </tr>
 
-| Custom TX PCB (Top) | Custom TX 3D Render |
-| :---: | :---: |
-| ![TX PCB Top](docs/images/tx_pcb_top.png) | ![TX 3D](docs/images/tx_3d_front.png) |
-| *2-layer 150 × 112 mm KiCad gamepad layout* | *Ergonomic controller form factor* |
+  <tr>
+    <th width="50%">Custom Drone CAD Design</th>
+    <th width="50%">F450 Flight Testbed</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/images/drone_cad.png" height="260" alt="Custom CAD"><br>
+      <em>Custom 3D airframe modeled in Fusion 360</em>
+    </td>
+    <td align="center">
+      <img src="docs/images/f450_build.jpeg" height="260" alt="F450 Testbed"><br>
+      <em>Active F450 test frame with Crossflight FC</em>
+    </td>
+  </tr>
 
-| Custom Drone CAD Design | F450 Flight Testbed |
-| :---: | :---: |
-| ![Custom CAD](docs/images/drone_cad.png) | ![F450 Testbed](docs/images/f450_build.jpg) |
-| *Custom 3D airframe modeled in Fusion 360* | *Active F450 test frame with Crossflight FC* |
-
-| Zero-PCB TX Prototype | Mission Planner Calibration |
-| :---: | :---: |
-| ![Zero PCB TX](docs/images/tx_prototype.jpg) | ![Mission Planner](docs/images/mission_planner.png) |
-| *Working bench prototype with OLED & toggles* | *Sensor, RC, and failsafe verification* |
-
----
+  <tr>
+    <th width="50%">Zero-PCB TX Prototype</th>
+    <th width="50%">Mission Planner Calibration</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/images/tx_prototype.jpeg" height="260" alt="Zero PCB TX"><br>
+      <em>Working bench prototype with OLED & toggles</em>
+    </td>
+    <td align="center">
+      <img src="docs/images/mission_planner.png" height="260" alt="Mission Planner"><br>
+      <em>Sensor, RC, and failsafe verification</em>
+    </td>
+  </tr>
+</table>
 
 ## ✅ Phase 1: Completed Subsystems
 
