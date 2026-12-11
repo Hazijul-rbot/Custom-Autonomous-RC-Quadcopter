@@ -30,15 +30,13 @@ To accelerate safe hardware-in-the-loop iteration, initial flight testing and PI
 
 ---
 
-## 🏗️ System Architecture
-
 ```mermaid
 flowchart TB
     subgraph GS["🎮 Ground Segment (Custom TX)"]
         direction LR
         JOY["Dual 2-Axis Joysticks<br/>(4x ADC1)"] --> ESP_TX["ESP32-WROOM-32E"]
         SW["ARM & MODE Toggles"] --> ESP_TX
-        ESP_TX <--> OLED["0.96&quot; I²C OLED<br/>+ Status LEDs / Buzzer"]
+        ESP_TX <--> OLED["0.96 in I2C OLED<br/>+ Status LEDs / Buzzer"]
         ESP_TX <--> NRF_TX["nRF24L01+ PA/LNA<br/>(2.4 GHz SMA)"]
     end
 
@@ -64,7 +62,6 @@ flowchart TB
     style AUTO stroke-dasharray: 5 5
 ```
 
----
 
 ## 🔄 Signal & Failsafe Pipeline
 
