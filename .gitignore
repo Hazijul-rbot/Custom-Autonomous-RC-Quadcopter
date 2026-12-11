@@ -1,0 +1,36 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+
+# Firmware / C++ / PlatformIO / Arduino
+.pio/
+build/
+*.o
+*.elf
+*.hex
+*.map
+*.d
+*.bin
+!logs/*.bin
+
+# KiCad
+*-backups/
+*.kicad_prl
+*.lck
+*.bak
+*.000
+fp-info-cache
+_autosave-*
+
+# CAD & 3D Printing (keep .step/.stl, ignore printer-specific gcode)
+*.gcode
+*.3mf.bak
+*.tmp
+
+# Mission Planner / Telemetry Temp Files
+*.tlog
+*.rlog
